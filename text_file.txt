@@ -4,6 +4,6 @@ Student: Gabriel Asonga
 
 This file is created to demonstrate
 uploading, editing and tracking file
-changes using GitHub.
+changes using GitHub. 
 This is the second version of the file.
 I have updated it to demonstrate GitHub version control.
